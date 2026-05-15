@@ -1,0 +1,27 @@
+@Base-URL = http://localhost:3000
+
+###Welcome GET/
+
+GET {{Base-URL}}
+
+### 1.users GET/users
+GET {{Base-URL}}/users
+
+### 2.users POST /users
+POST {{Base-URL}}/users
+Content-Type: application/json
+
+{ 
+    "name": "Jessica",
+    "email": "jessica@gmail.com",
+    "role": "user" 
+}
+
+### 3.users DELETE /users/:email
+DELETE {{Base-URL}}/users/alice@gmail.com
+Content-Type: application/json
+Authorization: admin
+
+
+### 4.CheckRole /me
+GET {{Base-URL}}/me
